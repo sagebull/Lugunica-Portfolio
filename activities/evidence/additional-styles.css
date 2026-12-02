@@ -1,0 +1,150 @@
+*{
+box-sizing: border-box;
+}
+
+body{
+margin: 0;
+font-family: Arial, sans-serif;
+background-color: #fff;
+}
+
+header{
+background-color: #d1915d;
+color: white;
+padding: 20px;
+}
+
+nav{
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+
+.logo{
+font-size: 24px;
+font-weight: bold;
+display: flex;
+align-items: center;
+gap: 15px; 
+}
+
+.logo-img{
+width: 50px;
+height: 50px;
+background-color: white;
+padding: 5px;
+border-radius: 50%;
+}
+
+.menu{
+display: flex;
+gap: 15px;
+}
+
+.menu a{
+color: white;
+text-decoration: none;
+padding: 10px;
+}
+
+main{
+padding: 30px;
+}
+
+.hero{
+background-color: #fbc6cc;
+min-height: 250px;
+padding: 30px;
+border-radius: 10px;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+
+.hero-text{
+width: 45%;
+display: flex;
+flex-direction: column;
+align-items: center;
+text-align: center;
+}
+
+.hero-button{
+background-color: #d8353a;
+color: white;
+padding: 12px 20px;
+border-radius: 5px;
+text-decoration: none;
+display: inline-block;
+margin-top: 20px;
+}
+
+.cards{
+margin-top: 30px;
+display: flex;
+justify-content: space-between;
+}
+
+.card{
+background-color: #d17d7d;
+padding: 20px;
+border: 1px solid #7d2b2b;
+border-radius: 10px;
+width: 30%;
+}
+
+.card h3{
+margin-top: 0;
+}
+
+.stats{
+margin-top: 30px;
+background-color: #d1915d;
+color: white;
+padding: 25px;
+display: flex;
+justify-content: space-around;
+align-items: center;
+}
+
+.stat{
+text-align: center;
+}
+
+.stat-number{
+font-size: 30px;
+font-weight: bold;
+}
+
+.team{
+margin-top: 30px;
+background-color: #d8353a;
+padding: 25px;
+border-radius: 10px;
+color: white; 
+}
+
+.members{
+display: flex;
+justify-content: space-between;
+gap: 20px;
+}
+
+.member{
+background-color: #fbc6cc;
+padding: 20px;
+border-radius: 8px;
+text-align: center;
+width: 200px;
+color: black; 
+}
+
+footer{
+margin-top: 30px;
+background-color: #d1915d;
+color: white;
+padding: 25px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
