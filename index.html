@@ -4,10 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#10141d">
-  <meta name="description" content="Portafolio digital con proyectos públicos desarrollados en ITSON.">
+  <meta name="description" content="Portafolio digital con proyectos y actividades académicas de desarrollo web.">
   <title>Portafolio | Diseño y desarrollo digital</title>
   <link rel="stylesheet" href="styles.css">
   <script src="app.js" defer></script>
+  <script src="activities.js" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -21,6 +22,7 @@
     <nav class="site-nav" id="site-nav" aria-label="Navegacion principal">
       <a href="#inicio">Inicio</a>
       <a href="#proyectos">Proyectos</a>
+      <a href="#actividades">Actividades</a>
       <a href="#enfoque">Enfoque</a>
       <a class="nav-cta" href="#proyectos">Explorar trabajo <span aria-hidden="true">↗</span></a>
     </nav>
@@ -32,11 +34,11 @@
         <p class="eyebrow"><span class="eyebrow-line"></span> PORTAFOLIO DIGITAL <span class="eyebrow-separator">/</span> ITSON 269832</p>
         <h1 id="hero-title">Ideas digitales,<br>hechas con <span>intención.</span></h1>
         <p class="hero-description">
-          Un espacio para explorar proyectos de software, experimentar con tecnologia y convertir ideas en experiencias utiles.
+          Proyectos de software, actividades académicas y ejercicios para aprender, experimentar y convertir ideas en experiencias útiles.
         </p>
         <div class="hero-actions">
           <a class="button button-primary" href="#proyectos">Ver proyectos <span aria-hidden="true">↓</span></a>
-          <a class="text-link" href="#enfoque">Conoce el enfoque <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="#actividades">Ver actividades <span aria-hidden="true">↗</span></a>
         </div>
         <div class="hero-footnote">
           <span class="footnote-mark" aria-hidden="true">✳</span>
@@ -91,11 +93,38 @@
       </div>
     </section>
 
+    <section class="activities-section page-width" id="actividades" aria-labelledby="activities-title">
+      <div class="section-topline">
+        <span class="section-index">02 <span>/</span> APRENDIZAJE</span>
+        <span class="section-note">PRACTICAS, INVESTIGACIONES Y PROYECTOS</span>
+      </div>
+      <div class="activities-heading">
+        <div>
+          <p class="eyebrow">ACTIVIDADES ACADEMICAS</p>
+          <h2 id="activities-title">Aprendizajes en <span>acción.</span></h2>
+        </div>
+        <label class="search-field">
+          <span class="search-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.2 4.2"></path></svg>
+          </span>
+          <input id="activity-search" type="search" placeholder="Buscar actividades..." aria-label="Buscar actividades por título, categoría o descripción">
+        </label>
+      </div>
+      <div class="activities-meta">
+        <p id="activity-status" role="status" aria-live="polite">Cargando actividades...</p>
+      </div>
+      <ul class="activity-grid" id="activity-grid" aria-live="polite" aria-busy="true"></ul>
+      <div class="activities-empty" id="activity-empty" hidden>
+        <h3>No hay coincidencias</h3>
+        <p>Prueba con otro título, categoría o tema.</p>
+      </div>
+    </section>
+
     <section class="approach-section" id="enfoque" aria-labelledby="approach-title">
       <div class="page-width approach-layout">
         <div class="approach-intro">
           <div class="section-topline">
-            <span class="section-index">02 <span>/</span> ENFOQUE</span>
+            <span class="section-index">03 <span>/</span> ENFOQUE</span>
             <span class="section-note">UNA IDEA A LA VEZ</span>
           </div>
           <p class="eyebrow">PROCESO CREATIVO</p>
@@ -129,7 +158,7 @@
       <span class="brand-mark" aria-hidden="true">p.</span>
       <span class="brand-name">PORTAFOLIO<span class="brand-divider">/</span><span class="brand-school">ITSON</span></span>
     </a>
-    <p>Proyectos publicados desde el archivo de Lugunica.</p>
+    <p>Proyectos y actividades académicas de Lugunica.</p>
     <a class="back-to-top" href="#inicio">VOLVER ARRIBA <span aria-hidden="true">↑</span></a>
     <span class="footer-year" id="footer-year"></span>
   </footer>
