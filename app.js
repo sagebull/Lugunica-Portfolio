@@ -125,6 +125,7 @@ function renderProjects() {
   grid.replaceChildren(fragment);
   grid.setAttribute("aria-busy", "false");
   countLabel.textContent = `${String(visibleProjects.length).padStart(2, "0")} / ${String(projects.length).padStart(2, "0")}`;
+  statusMessage.hidden = false;
 
   if (visibleProjects.length) {
     emptyState.hidden = true;
@@ -150,6 +151,7 @@ function renderProjects() {
 function setLoading() {
   grid.setAttribute("aria-busy", "true");
   countLabel.textContent = "";
+  statusMessage.hidden = false;
   statusMessage.textContent = "Cargando proyectos publicos...";
   emptyState.hidden = true;
   const placeholders = Array.from({ length: 3 }, () => {
@@ -175,11 +177,17 @@ function showLoadError(error) {
   grid.replaceChildren();
   grid.setAttribute("aria-busy", "false");
   countLabel.textContent = "";
+  if (error.status === 404) {
+    emptyState.hidden = true;
+    statusMessage.hidden = true;
+    retryButton.hidden = true;
+    return;
+  }
+
   emptyState.hidden = false;
-  emptyTitle.textContent = error.status === 404 ? "No encontramos este perfil" : "No se pudieron cargar los proyectos";
-  emptyCopy.textContent = error.status === 404
-    ? `La API no tiene un perfil con el ID ITSON ${ITSON_ID}. Confirma que sea el mismo ID registrado en el backoffice.`
-    : error.message || "Revisa tu conexion e intenta de nuevo.";
+  statusMessage.hidden = false;
+  emptyTitle.textContent = "No se pudieron cargar los proyectos";
+  emptyCopy.textContent = error.message || "Revisa tu conexion e intenta de nuevo.";
   statusMessage.textContent = "Ocurrio un problema al consultar el portafolio.";
   retryButton.hidden = false;
 }
