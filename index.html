@@ -7,7 +7,7 @@
   <meta name="description" content="Portafolio digital con proyectos y actividades académicas de desarrollo web.">
   <title>Portafolio | Diseño y desarrollo digital</title>
   <link rel="stylesheet" href="styles.css">
-  <script src="app.js" defer></script>
+  <script src="app.js?v=2" defer></script>
   <script src="activities.js" defer></script>
 </head>
 <body>
@@ -21,10 +21,9 @@
     </button>
     <nav class="site-nav" id="site-nav" aria-label="Navegacion principal">
       <a href="#inicio">Inicio</a>
-      <a href="#proyectos">Proyectos</a>
       <a href="#actividades">Actividades</a>
       <a href="#enfoque">Enfoque</a>
-      <a class="nav-cta" href="#proyectos">Explorar trabajo <span aria-hidden="true">↗</span></a>
+      <a class="nav-cta" href="#actividades">Ver actividades <span aria-hidden="true">↗</span></a>
     </nav>
   </header>
 
@@ -34,11 +33,11 @@
         <p class="eyebrow"><span class="eyebrow-line"></span> PORTAFOLIO DIGITAL <span class="eyebrow-separator">/</span> ITSON 269832</p>
         <h1 id="hero-title">Ideas digitales,<br>hechas con <span>intención.</span></h1>
         <p class="hero-description">
-          Proyectos de software, actividades académicas y ejercicios para aprender, experimentar y convertir ideas en experiencias útiles.
+          Proyectos de clase, prácticas y actividades académicas para aprender, experimentar y convertir ideas en experiencias útiles.
         </p>
         <div class="hero-actions">
-          <a class="button button-primary" href="#proyectos">Ver proyectos <span aria-hidden="true">↓</span></a>
-          <a class="text-link" href="#actividades">Ver actividades <span aria-hidden="true">↗</span></a>
+          <a class="button button-primary" href="#actividades">Ver actividades <span aria-hidden="true">↓</span></a>
+          <a class="text-link" href="#enfoque">Conoce el enfoque <span aria-hidden="true">↗</span></a>
         </div>
         <div class="hero-footnote">
           <span class="footnote-mark" aria-hidden="true">✳</span>
@@ -59,43 +58,12 @@
         <div class="visual-sticker"><span class="sticker-star" aria-hidden="true">✳</span><span>MAKE<br>IT MATTER</span></div>
         <div class="visual-caption"><span>DISEÑO</span><i></i><span>CODIGO</span><i></i><span>IDEAS</span></div>
       </div>
-      <a class="scroll-cue" href="#proyectos"><span></span> DESLIZA PARA EXPLORAR</a>
-    </section>
-
-    <section class="projects-section page-width" id="proyectos" aria-labelledby="projects-title">
-      <div class="section-topline">
-        <span class="section-index">01 <span>/</span> TRABAJO</span>
-        <span class="section-note">SELECCION PUBLICA · ITSON</span>
-      </div>
-      <div class="projects-heading">
-        <div>
-          <p class="eyebrow">PROYECTOS DESTACADOS</p>
-          <h2 id="projects-title">Ideas en <span>movimiento.</span></h2>
-        </div>
-        <label class="search-field">
-          <span class="search-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.2 4.2"></path></svg>
-          </span>
-          <input id="project-search" type="search" placeholder="Filtrar proyectos..." aria-label="Filtrar proyectos por titulo, descripcion o tecnologia">
-          <kbd>/</kbd>
-        </label>
-      </div>
-      <div class="projects-meta">
-        <p id="project-status" role="status" aria-live="polite">Cargando proyectos publicos...</p>
-        <span id="project-count" class="project-count"></span>
-      </div>
-      <ul class="project-grid" id="project-grid" aria-live="polite" aria-busy="true"></ul>
-      <div class="empty-state" id="empty-state" hidden>
-        <span class="empty-icon" aria-hidden="true">✳</span>
-        <h3 id="empty-title">Aun no hay proyectos publicados</h3>
-        <p id="empty-copy">Los proyectos agregados al portafolio apareceran aqui.</p>
-        <button class="text-button" id="retry-button" type="button" hidden>Intentar de nuevo <span aria-hidden="true">↻</span></button>
-      </div>
+      <a class="scroll-cue" href="#actividades"><span></span> DESLIZA PARA EXPLORAR</a>
     </section>
 
     <section class="activities-section page-width" id="actividades" aria-labelledby="activities-title">
       <div class="section-topline">
-        <span class="section-index">02 <span>/</span> APRENDIZAJE</span>
+        <span class="section-index">01 <span>/</span> APRENDIZAJE</span>
         <span class="section-note">PRACTICAS, INVESTIGACIONES Y PROYECTOS</span>
       </div>
       <div class="activities-heading">
@@ -124,13 +92,13 @@
       <div class="page-width approach-layout">
         <div class="approach-intro">
           <div class="section-topline">
-            <span class="section-index">03 <span>/</span> ENFOQUE</span>
+            <span class="section-index">02 <span>/</span> ENFOQUE</span>
             <span class="section-note">UNA IDEA A LA VEZ</span>
           </div>
           <p class="eyebrow">PROCESO CREATIVO</p>
           <h2 id="approach-title">Curiosidad que<br>se vuelve <span>codigo.</span></h2>
           <p class="approach-copy">Cada proyecto es una oportunidad para resolver algo real, aprender una herramienta nueva y cuidar los detalles que hacen que una experiencia funcione.</p>
-          <a class="text-link" href="#proyectos">Explorar proyectos <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="#actividades">Explorar actividades <span aria-hidden="true">↗</span></a>
         </div>
         <div class="principles">
           <article class="principle">

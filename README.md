@@ -1,10 +1,6 @@
 # Portafolio ITSON
 
-Portafolio publico e independiente del backoffice. Consulta proyectos sin login en:
-
-`GET https://portfolio-api-three-black.vercel.app/api/v1/publicProjects/269832`
-
-El ID esta definido en `app.js` (`ITSON_ID`). Cambialo si los proyectos pertenecen a otra cuenta. Las actividades de clase se muestran desde `activities.js` y no dependen de la API; asi permanecen disponibles aunque el perfil de proyectos no cargue.
+Portafolio publico con un catalogo estatico de actividades academicas, ejercicios y proyectos de clase. El contenido se muestra desde `activities.js` y no depende de una API externa.
 
 ## Evidencias y actividades
 
@@ -23,9 +19,9 @@ Sirve esta carpeta con una extension como Live Server en VS Code o con el servid
 python -m http.server 5500
 ```
 
-Abre `http://localhost:5500`. No abras `index.html` directamente como archivo: el navegador necesita un origen HTTP para consultar la API.
+Abre `http://localhost:5500` para revisar la pagina y sus enlaces desde un servidor local.
 
-La lista de proyectos admite filtro instantaneo por titulo, descripcion o tecnologia. Las actividades tambien se pueden filtrar por titulo, categoria o tema. Los proyectos, tecnologias e imagenes se crean desde el backoffice y se obtienen del endpoint publico.
+Las actividades se pueden filtrar por titulo, categoria o tema.
 
 ## Actualizar GitHub Pages
 
